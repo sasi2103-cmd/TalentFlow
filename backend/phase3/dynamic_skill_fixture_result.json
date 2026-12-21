@@ -1,0 +1,93 @@
+{
+  "skills": [
+    {
+      "skill_name": "PLC programming",
+      "category": "Industrial Automation",
+      "importance": "Mandatory",
+      "source_evidence": "Strong experience with PLC programming using CODESYS and Structured Text.",
+      "minimum_experience_years": 0,
+      "confidence": 0.95
+    },
+    {
+      "skill_name": "CODESYS",
+      "category": "PLC Tools",
+      "importance": "Mandatory",
+      "source_evidence": "Strong experience with PLC programming using CODESYS and Structured Text.",
+      "minimum_experience_years": 0,
+      "confidence": 0.95
+    },
+    {
+      "skill_name": "Structured Text",
+      "category": "PLC Language",
+      "importance": "Mandatory",
+      "source_evidence": "Strong experience with PLC programming using CODESYS and Structured Text.",
+      "minimum_experience_years": 0,
+      "confidence": 0.95
+    },
+    {
+      "skill_name": "OPC UA",
+      "category": "Protocol",
+      "importance": "Mandatory",
+      "source_evidence": "Configure OPC UA and Modbus communication.",
+      "minimum_experience_years": 0,
+      "confidence": 0.95
+    },
+    {
+      "skill_name": "Modbus",
+      "category": "Protocol",
+      "importance": "Mandatory",
+      "source_evidence": "Configure OPC UA and Modbus communication.",
+      "minimum_experience_years": 0,
+      "confidence": 0.95
+    },
+    {
+      "skill_name": "WinCC",
+      "category": "HMI",
+      "importance": "Desirable",
+      "source_evidence": "Experience with WinCC and Factory Talk View.",
+      "minimum_experience_years": 0,
+      "confidence": 0.95
+    },
+    {
+      "skill_name": "Factory Talk View",
+      "category": "HMI",
+      "importance": "Desirable",
+      "source_evidence": "Experience with WinCC and Factory Talk View.",
+      "minimum_experience_years": 0,
+      "confidence": 0.95
+    },
+    {
+      "skill_name": "Railway",
+      "category": "Domain",
+      "importance": "Unclassified",
+      "source_evidence": "Company provides solutions to railway and medical customers.",
+      "minimum_experience_years": 0,
+      "confidence": 0.95
+    }
+  ],
+  "mandatory_skills": [
+    "PLC programming",
+    "CODESYS",
+    "Structured Text",
+    "OPC UA",
+    "Modbus"
+  ],
+  "desirable_skills": [
+    "WinCC",
+    "Factory Talk View"
+  ],
+  "unclassified_skills": [
+    "Railway"
+  ],
+  "soft_skills": [],
+  "education": "",
+  "experience_years": 0,
+  "max_experience_years": 0,
+  "domain": "Industrial Automation",
+  "domain_knowledge": [],
+  "notes": [],
+  "provider": "ollama+evidence-validation",
+  "model": "qwen3.5:2b",
+  "analysis_status": "completed",
+  "analysis_note": "Open-vocabulary extraction; each skill must be evidenced in the uploaded JD/SOW."
+}

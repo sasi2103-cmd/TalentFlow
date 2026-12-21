@@ -1,0 +1,11 @@
+Phase 3 offline validation report
+
+- Python syntax compilation: PASS for main.py, sow_parser.py, local_ai.py.
+- Parser DOCX smoke test: PASS for all 13 supplied documents (all parsed without exception).
+- Role title/experience spot checks: ASIC Design Engineer = 8+ years; Senior System Level Verification Engineer = 7 years; Functional Safety Developer = 3–5 years; Embedded Linux BSP = 8–15 years; Python Fullstack and Cloud Developer = 4+ years; System Test Automation Engineer = title extracted and 4 openings.
+- Dynamic-skill fixture: PASS. New/unlisted PLC skills (CODESYS, Structured Text, OPC UA, Modbus) were retained; Good-to-have WinCC and Factory Talk View were classified Desirable; railway customer mention in company information was not promoted to Mandatory.
+- Live Ollama integration: NOT RUN in this environment.
+- Live FastAPI/Swagger and Windows SQLite save/reload: NOT RUN.
+- Resume matching regression against the existing database: NOT RUN.
+
+Parser smoke tests validate document reading and selected metadata only; they do not prove AI skill extraction quality. Review `parser_regression_results.json` for remaining fields requiring recruiter review.

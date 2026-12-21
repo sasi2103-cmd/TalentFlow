@@ -1,0 +1,207 @@
+[
+  {
+    "file": "Job Description_ASIC Design Engineer(1).docx",
+    "title": "ASIC Design Engineer",
+    "min_exp": 8,
+    "max_exp": 0,
+    "openings": 0,
+    "location": "Hyderabad / Bangalore",
+    "description_extracted": true,
+    "responsibilities_extracted": true,
+    "missing_fields": [
+      "SOW/JD number",
+      "Required skills",
+      "Number of openings"
+    ]
+  },
+  {
+    "file": "Job Description_Senior System Level Verification Engineer(1).docx",
+    "title": "Senior System Level Verification Engineer",
+    "min_exp": 7,
+    "max_exp": 0,
+    "openings": 0,
+    "location": "Hyderabad / Bangalore",
+    "description_extracted": true,
+    "responsibilities_extracted": true,
+    "missing_fields": [
+      "SOW/JD number",
+      "Required skills",
+      "Number of openings"
+    ]
+  },
+  {
+    "file": "11187.docx",
+    "title": "Software Engineer- SWE",
+    "min_exp": 0,
+    "max_exp": 0,
+    "openings": 0,
+    "location": "Bangalore",
+    "description_extracted": false,
+    "responsibilities_extracted": true,
+    "missing_fields": [
+      "SOW/JD number",
+      "Job description",
+      "Required skills",
+      "Experience",
+      "Number of openings"
+    ]
+  },
+  {
+    "file": "Job title11101.docx",
+    "title": "Functional Safety Developer",
+    "min_exp": 3,
+    "max_exp": 5,
+    "openings": 2,
+    "location": "CHIL SEZ IT Park , Coimbatore",
+    "description_extracted": false,
+    "responsibilities_extracted": false,
+    "missing_fields": [
+      "SOW/JD number",
+      "Job description",
+      "Required skills"
+    ]
+  },
+  {
+    "file": "11038_SOW_Test Automation.docx",
+    "title": "11038 SOW Test Automation",
+    "min_exp": 0,
+    "max_exp": 0,
+    "openings": 1,
+    "location": "Pune",
+    "description_extracted": true,
+    "responsibilities_extracted": true,
+    "missing_fields": [
+      "SOW/JD number",
+      "Required skills",
+      "Experience"
+    ]
+  },
+  {
+    "file": "10933_SOW_ECF2_PLC_Programming_JD.docx",
+    "title": "10933 SOW ECF2 PLC Programming JD",
+    "min_exp": 0,
+    "max_exp": 0,
+    "openings": 0,
+    "location": "",
+    "description_extracted": true,
+    "responsibilities_extracted": true,
+    "missing_fields": [
+      "SOW/JD number",
+      "Required skills",
+      "Experience",
+      "Location",
+      "Number of openings"
+    ]
+  },
+  {
+    "file": "10992_Embedded Linux BSP.docx",
+    "title": "10992 Embedded Linux BSP",
+    "min_exp": 8,
+    "max_exp": 15,
+    "openings": 0,
+    "location": "",
+    "description_extracted": true,
+    "responsibilities_extracted": true,
+    "missing_fields": [
+      "SOW/JD number",
+      "Required skills",
+      "Location",
+      "Number of openings"
+    ]
+  },
+  {
+    "file": "10933_SOW_Python_Fullstack_Cloud_Developer.docx",
+    "title": "Python Fullstack and Cloud Developer",
+    "min_exp": 4,
+    "max_exp": 0,
+    "openings": 1,
+    "location": "Bangalore",
+    "description_extracted": true,
+    "responsibilities_extracted": true,
+    "missing_fields": [
+      "SOW/JD number",
+      "Required skills"
+    ]
+  },
+  {
+    "file": "10902_C++ developer.docx",
+    "title": "10902 C++ developer",
+    "min_exp": 5,
+    "max_exp": 8,
+    "openings": 0,
+    "location": "",
+    "description_extracted": true,
+    "responsibilities_extracted": true,
+    "missing_fields": [
+      "SOW/JD number",
+      "Required skills",
+      "Location",
+      "Number of openings"
+    ]
+  },
+  {
+    "file": "10810_Embedded C++ developer.docx",
+    "title": "10810 Embedded C++ developer",
+    "min_exp": 5,
+    "max_exp": 8,
+    "openings": 0,
+    "location": "",
+    "description_extracted": true,
+    "responsibilities_extracted": true,
+    "missing_fields": [
+      "SOW/JD number",
+      "Required skills",
+      "Location",
+      "Number of openings"
+    ]
+  },
+  {
+    "file": "10718_Embedded_C_developer_EBH1-BAN grade 3.docx",
+    "title": "10718 Embedded C developer EBH1 BAN grade 3",
+    "min_exp": 6,
+    "max_exp": 8,
+    "openings": 0,
+    "location": "",
+    "description_extracted": true,
+    "responsibilities_extracted": true,
+    "missing_fields": [
+      "SOW/JD number",
+      "Required skills",
+      "Location",
+      "Number of openings"
+    ]
+  },
+  {
+    "file": "10716_HW_Evaluation_Linux.docx",
+    "title": "10716 HW Evaluation Linux",
+    "min_exp": 0,
+    "max_exp": 0,
+    "openings": 0,
+    "location": "",
+    "description_extracted": true,
+    "responsibilities_extracted": true,
+    "missing_fields": [
+      "SOW/JD number",
+      "Required skills",
+      "Experience",
+      "Location",
+      "Number of openings"
+    ]
+  },
+  {
+    "file": "10663_SystemTest.docx",
+    "title": "System Test Automation Engineer",
+    "min_exp": 0,
+    "max_exp": 0,
+    "openings": 4,
+    "location": "Bangalore",
+    "description_extracted": false,
+    "responsibilities_extracted": false,
+    "missing_fields": [
+      "SOW/JD number",
+      "Job description",
+      "Required skills",
+      "Experience"
+    ]
+  }
+]

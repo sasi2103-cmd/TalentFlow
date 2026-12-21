@@ -1,0 +1,25 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+node_modules/
+dist/
+.angular/
+
+.env
+.env.*
+!.env.example
+.secret_key
+
+*.db
+*.sqlite
+*.sqlite3
+*.log
+*.tmp
+*.bak
+
+uploads/
+resumes/
+Backup/
+Actual Data/
+sample-data/

@@ -1,0 +1,34 @@
+TalentFlow integrated source
+Built on: TalentFlow_Source_20261109_080505.zip  (your latest) + my fixes.
+Overlay it on D:\TalentFlow (existing files with the same name are replaced; .venv, node_modules, the database and
+any file NOT in this zip, such as pages\resumes\resumes.ts, are left alone).
+
+Added or changed compared with your 08:05 zip
+  backend\app\main.py            strong-match rule (all mandatory skills + score >= 65), cached summary, admin-only
+                                 "delete all", audit of bulk deletes / uploads / revisions, revisions mark the old one
+                                 Superseded, one duplicate rule for staff and vendor resume uploads (file, email,
+                                 phone = last 10 digits), Excel import key = Req ID + customer, vendors never receive
+                                 customer names, vendor-submitted matches keep their score explanation
+  backend\app\matching_engine.py same results, about 12x faster
+  backend\app\routers\skill_matrix.py   the recruiter's own mandatory/desirable skills are now always rows of the matrix
+                                 (before, skills outside the built-in automotive/Linux catalog were dropped and
+                                 non-automotive requirements got an empty matrix)
+  talentflow-ui\...\api.ts, matches.ts, requirements.ts, library.ts, interview.ts, auth\submissions.ts, auth\vendor.ts
+                                 new statuses and vendor tag on Matches, "Review and comment" link, Delete all only for
+                                 admins, new score colours, summary refresh button, SOW details in pop-ups
+  talentflow-ui\src\app\app.ts   removed the duplicated "Candidate Evaluation" menu entry
+  Create_TalentFlow_Minimal_Zip.bat / .ps1   packs only the files needed to run the app, and warns about missing ones
+
+Still missing from the project zip (the app cannot build without it)
+  talentflow-ui\src\app\pages\resumes\resumes.ts      (imported by app.routes.ts)
+Your zip script skips any folder named "resumes". Use Create_TalentFlow_Minimal_Zip.bat instead.
+
+Things to know (not changed)
+  - Three different numbers exist for one candidate: Match score (Matches page, strong = 65+ and all mandatory skills),
+    Skill evaluation (Candidate Evaluation, 0-5 scale, strict about proof of depth), Interview guide level.
+    Name them clearly on screen so users do not compare them.
+  - backend\requirements.txt contains pywin32: legacy .doc files are read through Microsoft Word on the same computer.
+    Without Word, use .docx or PDF.
+  - If OPENAI_API_KEY is set, the skill-matrix analysis sends the requirement text to OpenAI. Leave it unset to keep
+    everything local.
+  - streamlit_reports has no login; it only listens on 127.0.0.1 and opens the database read-only.

@@ -1,0 +1,57 @@
+{
+  "skills": [
+    {
+      "skill_name": "RTL coding",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "Micro-architecture design, RTL coding"},
+    {
+      "skill_name": "Synthesis",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "synthesis"},
+    {
+      "skill_name": "Timing closure",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "timing closure"},
+    {
+      "skill_name": "Documentation of RTL blocks",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "documentation of RTL blocks"},
+    {
+      "skill_name": "Performance optimization",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "performance and power optimization"},
+    {
+      "skill_name": "Power optimization",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "performance and power optimization"},
+    {
+      "skill_name": "FPGA emulation",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "HAPS and Veloce FPGA emulation"},
+    {
+      "skill_name": "Verilog",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "Expertise in Verilog"},
+    {
+      "skill_name": "SoC integration",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "SoC integration"},
+    {
+      "skill_name": "Assertions",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "assertions"},
+    {
+      "skill_name": "Coverage analysis",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "coverage analysis"},
+    {
+      "skill_name": "PCIe",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "PCIe"},
+    {
+      "skill_name": "USB",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "USB"},
+    {
+      "skill_name": "Ethernet",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "Ethernet"},
+    {
+      "skill_name": "DDR3/4",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "DDR3/4"},
+    {
+      "skill_name": "LPDDR",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "LPDDR"},
+    {
+      "skill_name": "I2C/I3C",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "I2C/I3C"},
+    {
+      "skill_name": "SPI",
+      "category": "Mandatory","importance": "Mandatory","source_evidence": "SPI/SPI/SD/SDIO/eMMC and UART (UART)"}
+  ],"experience_years": 8,"education": "None specified","notes": []}
