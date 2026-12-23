@@ -1,25 +1,38 @@
-﻿__pycache__/
+# Python cache
+__pycache__/
 *.py[cod]
-.venv/
-venv/
-node_modules/
-dist/
-.angular/
 
+# Secrets
 .env
 .env.*
 !.env.example
 .secret_key
+*.pem
+*.key
 
+# Databases
 *.db
 *.sqlite
 *.sqlite3
-*.log
-*.tmp
-*.bak
 
+# Candidate documents and confidential data
 uploads/
 resumes/
 Backup/
-Actual Data/
-sample-data/
+backup*/
+sample-data/Resume/
+sample-data/Sample resume/
+sample-data/Samples resumes and requirements/
+*.pdf
+*.doc
+*.docx
+
+# Backup archives
+*.zip
+*.bak
+*.backup
+
+# Angular
+node_modules/
+dist/
+.angular/
